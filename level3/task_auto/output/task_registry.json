@@ -1,0 +1,38 @@
+{
+  "daily-backup": {
+    "name": "daily-backup",
+    "description": "Backs up output folder daily",
+    "interval_seconds": 86400,
+    "last_run": "2026-05-16T21:08:30.632949",
+    "run_count": 3,
+    "enabled": true,
+    "errors": 0
+  },
+  "log_rotation": {
+    "name": "log_rotation",
+    "description": "Rotates logs every hour",
+    "interval_seconds": 3600,
+    "last_run": "2026-05-16T21:08:30.633373",
+    "run_count": 3,
+    "enabled": true,
+    "errors": 0
+  },
+  "health_check": {
+    "name": "health_check",
+    "description": "Writes a health-check heartbeat",
+    "interval_seconds": 300,
+    "last_run": "2026-05-16T21:08:30.634234",
+    "run_count": 3,
+    "enabled": true,
+    "errors": 0
+  },
+  "temp_cleanup": {
+    "name": "temp_cleanup",
+    "description": "Removes temp files every 12 hours",
+    "interval_seconds": 43200,
+    "last_run": "2026-05-16T21:08:30.634712",
+    "run_count": 3,
+    "enabled": true,
+    "errors": 0
+  }
+}

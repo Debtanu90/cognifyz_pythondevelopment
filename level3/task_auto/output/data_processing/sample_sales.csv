@@ -1,0 +1,7 @@
+date,product,region,quantity,revenue
+2024-01-01,Widget A,North,10,500
+2024-01-02,Widget B,South,5,
+2024-01-03,Widget A,North,8,400
+2024-01-04,Widget C,East,12,600
+2024-01-05,Widget B,South,7,350
+2024-01-06,,West,3,150

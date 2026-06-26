@@ -1,0 +1,33 @@
+1.Module import
+2. weblink
+3. response = requests.get(url)
+4. ifelse statement-
+if response.status_code == 200:
+print("Succesfull")
+else:
+print("Fail")
+exit()
+
+5.Parse HTML
+soup = BeautifulSoup(request.text, "html.parser")
+6.Find qoute blocks
+quotes = soup.find_all("div", class_="quote")
+
+7. Store Data
+data = []
+8.extract quote and author
+ for loop
+for  quote in quotes:
+text = quote.find("span", class_="text").text
+author = quote.find("small", class_="author").text
+
+data.append({
+"Quote": text,
+"Author": author
+})
+
+df = pd.DataFrame(data)
+df.to_csv("data\data.csv", index=False)
+
+print("scraped successfully")
+print(df)
